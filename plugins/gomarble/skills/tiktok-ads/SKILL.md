@@ -11,7 +11,7 @@ Read, analyze and operate TikTok Ads through GoMarble. For new launches, use `la
 
 ## Setup and conventions
 
-- Accounts: `tiktok_list_ad_accounts`. Details, currency and timezone: `tiktok_get_account_details`. Money is in the advertiser's currency, never micros; pass `currency_code` on changes.
+- Accounts: `tiktok_list_ad_accounts`. Details, currency and timezone: `tiktok_get_account_details`. Money is in the advertiser's currency, never micros; include `currency_code` on changes.
 - Business Centers: `tiktok_list_business_centers` (β) supplies the `bc_id` that finance and catalog tools need.
 - Lists paginate. When a response says `has_more_pages`, call `tiktok_fetch_pagination` before totaling.
 - Regular list tools don't return Smart+ campaigns. Use `tiktok_get_smart_plus` (β) for those.
