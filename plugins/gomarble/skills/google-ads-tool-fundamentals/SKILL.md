@@ -35,8 +35,9 @@ Always confirm account currency before showing monetary values; never assume USD
 Use GAQL relative ranges where possible — they're more reliable than fixed dates:
 - `segments.date DURING LAST_7_DAYS`
 - `segments.date DURING LAST_30_DAYS`
-- `segments.date DURING LAST_90_DAYS`
 - `segments.date DURING THIS_MONTH` / `LAST_MONTH`
+
+`DURING` has no 90-day or 12-month option. For longer windows use `segments.date BETWEEN 'YYYY-MM-DD' AND 'YYYY-MM-DD'`.
 
 For week-over-week or month-over-month comparison, run two queries with different `DURING` clauses and compute deltas locally.
 
